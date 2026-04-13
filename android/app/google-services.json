@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "552242388847",
+    "project_id": "vips-app-corretora",
+    "storage_bucket": "vips-app-corretora.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552242388847:android:88af4bb17dacbfc5be129a",
+        "android_client_info": {
+          "package_name": "com.example.vips_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "552242388847-ofoprl47ligp5r1jmpk0lhfl82so4ski.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUIyIzFWeg6CmSFVa1GwYkXg994BC3DJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "552242388847-ofoprl47ligp5r1jmpk0lhfl82so4ski.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "552242388847-8qdf610o715ddpkr1mcda149r8rasmnd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.vipsApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
